@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iwencai-augmentation"
+version = "1.0.0"
+description = "Deterministic controlled augmentation for iwencai category 01 queries"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+iwencai-augment = "iwencai_augmentation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["iwencai_augmentation*"]

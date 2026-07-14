@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.outputs.stage-*/
+.outputs.backup-*/
+
+# Private source data and generated review artifacts stay local.
+*.jsonl
+*.xlsx
+*.xls
+*.csv
+*.docx
+outputs/
+processed/
+
+# Generated analysis and standalone review pages.
+iwencai_online_query_report.html
+phase0_annotation_workbench_embedded.html
