@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "iwencai-augmentation"
-version = "1.0.0"
-description = "Deterministic controlled augmentation for iwencai category 01 queries"
+version = "2.0.0"
+description = "Dual-layer executable semantics and readable templates for iwencai queries"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []

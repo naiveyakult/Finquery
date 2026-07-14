@@ -14,6 +14,7 @@ dist/
 
 # Private source data and generated review artifacts stay local.
 *.jsonl
+!tests/fixtures/*.jsonl
 *.xlsx
 *.xls
 *.csv
@@ -24,3 +25,7 @@ processed/
 # Generated analysis and standalone review pages.
 iwencai_online_query_report.html
 phase0_annotation_workbench_embedded.html
+
+# Local semantic-template production runs and spreadsheet runtime links.
+.local/
+node_modules/
